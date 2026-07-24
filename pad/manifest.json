@@ -1,0 +1,32 @@
+{
+  "name": "VoucherImageArchiver",
+  "displayName": "Voucher Image Archiver",
+  "version": "0.1.0",
+  "description": "Power Automate Desktop flow package for extracting voucher numbers from images, validating them, and archiving renamed copies.",
+  "entryFlow": "VoucherImageArchiver",
+  "subflows": [
+    "Initialize",
+    "Load Settings",
+    "Search Images",
+    "Process Image",
+    "Extract Voucher Number",
+    "Validate Number",
+    "Duplicate Checker",
+    "Archive Image",
+    "Manual Review",
+    "Generate Report",
+    "Cleanup"
+  ],
+  "dependencies": {
+    "python": ">=3.10",
+    "sqlite": ">=3.35",
+    "powershell": ">=5.1"
+  },
+  "helperScripts": [
+    "scripts/ocr_extract.py",
+    "scripts/init_database.py",
+    "scripts/run_ocr.ps1"
+  ],
+  "configuration": "config/settings.example.json",
+  "databaseSchema": "database/schema.sql"
+}

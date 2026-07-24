@@ -1,0 +1,20 @@
+{
+  "Settings": "CustomObject",
+  "SourceFolder": "Text",
+  "ArchiveFolder": "Text",
+  "ImageQueue": "List",
+  "CurrentImagePath": "Text",
+  "CurrentImageHash": "Text",
+  "DetectedText": "Text",
+  "VoucherNumber": "Text",
+  "VoucherType": "Text",
+  "ExtractionSource": "Text",
+  "ProcessingStatus": "Text",
+  "ErrorMessage": "Text",
+  "TotalImages": "Number",
+  "ProcessedImages": "Number",
+  "SuccessCount": "Number",
+  "ErrorCount": "Number",
+  "ManualReviewCount": "Number",
+  "DuplicateCount": "Number"
+}

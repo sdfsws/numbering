@@ -1,0 +1,30 @@
+{
+  "source_folder": "",
+  "archive_folder": "archive",
+  "manual_review_folder": "manual_review",
+  "reports_folder": "reports",
+  "database_path": "data/vouchers.sqlite3",
+  "recursive_search": true,
+  "supported_extensions": [".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp", ".pdf"],
+  "voucher": {
+    "type": "default",
+    "start_number": 1,
+    "end_number": 999999,
+    "zero_padding": 6,
+    "filename_regex": "(?<!\\d)(\\d{1,6})(?!\\d)"
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "language": "eng",
+    "prefer_filename_before_ocr": true,
+    "timeout_seconds": 30
+  },
+  "duplicates": {
+    "image_hash_policy": "skip",
+    "voucher_number_policy": "manual_review"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_folder": "logs"
+  }
+}
